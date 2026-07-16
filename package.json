@@ -1,0 +1,32 @@
+{
+  "name": "crisisradar",
+  "version": "1.0.0",
+  "description": "CrisisRadar - Slack Agent for Real-time Crisis Monitoring & War Room Coordination",
+  "main": "dist/agents/index.js",
+  "scripts": {
+    "dev": "tsx src/agents/index.ts",
+    "mcp": "tsx src/mcp-server/server.ts",
+    "build": "tsc",
+    "start": "node dist/agents/index.js",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@google/genai": "latest",
+    "@modelcontextprotocol/sdk": "^1.0.1",
+    "@slack/bolt": "^3.21.0",
+    "@slack/web-api": "^7.8.0",
+    "@supabase/supabase-js": "^2.48.0",
+    "dotenv": "^16.4.7",
+    "openai": "latest",
+    "@anthropic-ai/sdk": "latest",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.24",
+    "tsx": "^4.7.1",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
